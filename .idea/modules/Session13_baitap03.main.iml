@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module version="4">
+  <component name="FacetManager">
+    <facet type="jpa" name="JPA">
+      <configuration>
+        <setting name="validation-enabled" value="true" />
+        <setting name="provider-name" value="Hibernate" />
+        <datasource-mapping>
+          <factory-entry name="Session13_baitap03.main" value="86fde7df-e555-4bb9-9470-f210de3ddeca" />
+        </datasource-mapping>
+        <naming-strategy-map>
+          <unit-entry name="Session13_baitap03.main" />
+        </naming-strategy-map>
+      </configuration>
+    </facet>
+  </component>
+</module>
